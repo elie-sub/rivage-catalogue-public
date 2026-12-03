@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "lastCollectedAt": "2026-11-30T20:02:13.639Z",
-  "updatedAt": "2026-11-30T20:02:13.639Z",
-  "lastAttemptAt": "2026-11-30T20:02:13.639Z",
+  "lastCollectedAt": "2026-12-03T08:47:52.103Z",
+  "updatedAt": "2026-12-03T08:47:52.103Z",
+  "lastAttemptAt": "2026-12-03T08:47:52.103Z",
   "sources": [
     {
       "id": "pozzo",
@@ -184,7 +184,7 @@
       ],
       "priority": 3,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": false,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -231,7 +231,7 @@
       ],
       "priority": 4,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": false,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -316,7 +316,7 @@
       ],
       "priority": 8,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": false,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -666,7 +666,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -715,7 +715,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -764,7 +764,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -812,7 +812,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -861,7 +861,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -907,7 +907,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -953,7 +953,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1001,7 +1001,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1098,7 +1098,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1196,7 +1196,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1243,7 +1243,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1340,7 +1340,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1390,7 +1390,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1441,7 +1441,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1493,7 +1493,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1541,7 +1541,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1553,7 +1553,8 @@
       "possibleDuplicate": true,
       "possibleDuplicateIds": [
         "laforet-48",
-        "leboncoin-3204290111"
+        "leboncoin-3204290111",
+        "pozzo-7d141c7807a3"
       ],
       "duplicateCandidateOf": "laforet-48"
     },
@@ -1590,7 +1591,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1636,7 +1637,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1681,7 +1682,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1783,7 +1784,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1885,7 +1886,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -1932,7 +1933,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2027,7 +2028,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2040,7 +2041,8 @@
       "possibleDuplicate": true,
       "possibleDuplicateIds": [
         "century-b7ce31a291d8",
-        "pozzo-a5e5de53f2be"
+        "pozzo-a5e5de53f2be",
+        "pozzo-7d141c7807a3"
       ]
     },
     {
@@ -2176,7 +2178,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2226,7 +2228,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2274,7 +2276,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2324,7 +2326,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2371,7 +2373,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2417,7 +2419,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2466,7 +2468,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2521,7 +2523,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2672,7 +2674,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2871,7 +2873,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2921,7 +2923,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -2973,7 +2975,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3078,7 +3080,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3129,7 +3131,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3179,7 +3181,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3226,7 +3228,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3326,7 +3328,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3523,7 +3525,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3574,7 +3576,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3623,7 +3625,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3673,7 +3675,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3726,7 +3728,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3819,7 +3821,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3868,7 +3870,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -3918,7 +3920,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4070,7 +4072,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4119,7 +4121,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4169,7 +4171,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4216,7 +4218,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4265,7 +4267,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4314,7 +4316,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4362,7 +4364,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4410,7 +4412,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4460,7 +4462,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4509,7 +4511,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4607,7 +4609,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4653,7 +4655,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4699,7 +4701,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4746,7 +4748,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4793,7 +4795,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4840,7 +4842,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4889,7 +4891,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4937,7 +4939,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -4991,7 +4993,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5044,7 +5046,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5212,7 +5214,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5259,7 +5261,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5359,7 +5361,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5406,7 +5408,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5590,7 +5592,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5635,7 +5637,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5679,7 +5681,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5726,7 +5728,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5774,7 +5776,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5827,7 +5829,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5872,7 +5874,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5919,7 +5921,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -5969,7 +5971,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -6064,7 +6066,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -6110,7 +6112,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -6158,7 +6160,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -6208,7 +6210,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7064,7 +7066,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7161,7 +7163,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7208,7 +7210,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7353,7 +7355,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7402,7 +7404,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7688,7 +7690,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7736,7 +7738,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -7882,7 +7884,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8081,7 +8083,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8131,7 +8133,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8178,7 +8180,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8230,7 +8232,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8277,7 +8279,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8373,7 +8375,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8419,7 +8421,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8469,7 +8471,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8563,7 +8565,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8574,7 +8576,8 @@
       "listingSources": [],
       "possibleDuplicate": true,
       "possibleDuplicateIds": [
-        "pozzo-907a22f244ef"
+        "pozzo-907a22f244ef",
+        "pozzo-7d141c7807a3"
       ],
       "duplicateCandidateOf": "pozzo-907a22f244ef"
     },
@@ -8615,7 +8618,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8664,7 +8667,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8757,7 +8760,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8803,7 +8806,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8848,7 +8851,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8898,7 +8901,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8948,7 +8951,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -8998,7 +9001,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9048,7 +9051,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9100,7 +9103,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9153,7 +9156,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9205,7 +9208,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9258,7 +9261,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9308,7 +9311,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9358,7 +9361,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9411,7 +9414,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9461,7 +9464,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9559,7 +9562,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9608,7 +9611,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9711,7 +9714,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9764,7 +9767,7 @@
       ],
       "priority": 20,
       "archived": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-03",
       "automated": true,
       "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
       "aliases": [
@@ -9775,11 +9778,59 @@
       "listingSources": [],
       "possibleDuplicate": false,
       "possibleDuplicateIds": []
+    },
+    {
+      "publishedAt": null,
+      "publicationEvidence": null,
+      "id": "pozzo-7d141c7807a3",
+      "title": "2 pièces · 48 m² à Granville",
+      "area": 48,
+      "rooms": 2,
+      "bedrooms": 1,
+      "floor": 3,
+      "price": 165000,
+      "zone": "Granville · secteur à confirmer",
+      "center": false,
+      "condition": "unknown",
+      "dpe": "?",
+      "agency": "Pozzo Immobilier",
+      "ref": "54648",
+      "charges": null,
+      "tax": null,
+      "ownerCharges": 350,
+      "works": 53000,
+      "rent": 625,
+      "occupied": false,
+      "source": "https://www.pozzo-immobilier.fr/fr/immobilier/vente/appartement/granville/appartement-de-2-pieces-4755-m2-a-vendre-a-granville/125344",
+      "photo": "https://s3.eu-west-3.amazonaws.com/prod-enligne.immo-uploads/medias/P498/5mhoqlXig5/Appartement_de_2_pieces_47_55_m2_a_vendre_a_GRANVILLE_0.webp",
+      "description": "Appartement de 48 m² et 2 pièces à Granville. Caractéristiques extraites de la fiche de l’agence ; les montants de travaux et de loyer sont des hypothèses de simulation.",
+      "assets": [
+        "Cave annoncée"
+      ],
+      "risks": [
+        "Loyer et travaux : hypothèses automatiques de présélection, à confirmer par avis locatifs et devis.",
+        "Adresse exacte, copropriété et disponibilité à confirmer auprès de l’agence.",
+        "Hypercentre non confirmé par le descriptif.",
+        "DPE et faisabilité de la rénovation énergétique à vérifier avant toute décision."
+      ],
+      "priority": 20,
+      "archived": false,
+      "checked": "2026-12-03",
+      "automated": true,
+      "estimateBasis": "Barème indicatif, non devisé : loyer 13–17 €/m²/mois plafonné à 950 € ; travaux 250 ou 1 100 €/m² selon état/DPE, plus 15 % d’imprévus.",
+      "firstSeenAt": "2026-12-03T08:47:52.103Z",
+      "possibleDuplicate": true,
+      "possibleDuplicateIds": [
+        "pozzo-e2ab03f356c7",
+        "pozzo-907a22f244ef",
+        "pozzo-a5e5de53f2be"
+      ],
+      "duplicateCandidateOf": "pozzo-907a22f244ef"
     }
   ],
   "deduplication": {
-    "checkedAt": "2026-11-30T20:02:13.639Z",
+    "checkedAt": "2026-12-03T08:47:52.103Z",
     "confirmedMerged": 0,
-    "hiddenCandidates": 36
+    "hiddenCandidates": 37
   }
 }
