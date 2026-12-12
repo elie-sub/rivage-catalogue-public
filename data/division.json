@@ -48,7 +48,7 @@
       "publishedAt": null,
       "verification": "direct",
       "photo": "https://s3.eu-west-3.amazonaws.com/prod-enligne.immo-uploads/medias/P975/yoDw2tZZjz/Maison_Granville_4_piece_s_87_3_m2_0_origsmall.webp",
-      "lastAttemptAt": "2026-12-10T23:47:27.900072+00:00",
+      "lastAttemptAt": "2026-12-12T00:14:23.977602+00:00",
       "refreshStatus": "unavailable",
       "photos": [
         "https://s3.eu-west-3.amazonaws.com/prod-enligne.immo-uploads/medias/P975/yoDw2tZZjz/Maison_Granville_4_piece_s_87_3_m2_0_origsmall.webp"
@@ -117,7 +117,7 @@
       "publishedAt": null,
       "verification": "web_research",
       "photo": "https://www.ouestfrance-immo.com/photo-vente-maison-granville-50/207/maison-a-vendre-granville-20138509_1_1779184404_36ee0ccc7bd3834722cf429350a661d01de50464_rcrop_650-487_.jpg",
-      "lastAttemptAt": "2026-12-10T23:47:27.900683+00:00",
+      "lastAttemptAt": "2026-12-12T00:14:23.978249+00:00",
       "refreshStatus": "unavailable",
       "refreshMessage": "Données structurées non exploitables ; observation précédente conservée",
       "photos": [
@@ -186,7 +186,7 @@
       "publishedAt": null,
       "verification": "web_research",
       "photo": null,
-      "lastAttemptAt": "2026-12-10T23:47:27.901035+00:00",
+      "lastAttemptAt": "2026-12-12T00:14:23.978601+00:00",
       "refreshStatus": "unavailable",
       "refreshMessage": "Données structurées non exploitables ; observation précédente conservée"
     },
@@ -240,7 +240,7 @@
       "publishedAt": null,
       "verification": "web_research",
       "photo": "https://cdn3.french-property.com/agency_3772/Aqy6gi8c6whjy1l3/3772-Aqy6gi8c6whjy1l3-316200f7145396629e4d.jpg?height=500&width=750",
-      "lastAttemptAt": "2026-12-10T23:47:32.465306+00:00",
+      "lastAttemptAt": "2026-12-12T00:14:28.838139+00:00",
       "refreshStatus": "unavailable",
       "refreshMessage": "HTTP Error 403: Forbidden",
       "photos": [
@@ -325,7 +325,7 @@
       "publishedAt": null,
       "verification": "web_research",
       "photo": "https://photos.notariat.services/photos/60584668a.jpg",
-      "lastAttemptAt": "2026-12-10T23:47:32.593940+00:00",
+      "lastAttemptAt": "2026-12-12T00:14:28.893132+00:00",
       "refreshStatus": "unavailable",
       "refreshMessage": "Données structurées non exploitables ; observation précédente conservée",
       "photos": [
@@ -399,7 +399,7 @@
       "publishedAt": null,
       "verification": "web_research",
       "photo": "https://images.proprietes-privees.com/annonce/442879FSN/PROPRIETES-PRIVEES-442879FSN-1.jpg",
-      "lastAttemptAt": "2026-12-10T23:47:32.665837+00:00",
+      "lastAttemptAt": "2026-12-12T00:14:28.981166+00:00",
       "refreshStatus": "unavailable",
       "refreshMessage": "HTTP Error 403: Forbidden",
       "photos": [
@@ -420,6 +420,6 @@
       "photosCheckedAt": "2026-09-21T20:18:08.828446+00:00"
     }
   ],
-  "lastAttemptAt": "2026-12-10T23:47:34.687754+00:00",
+  "lastAttemptAt": "2026-12-12T00:14:31.253247+00:00",
   "mediaUpdatedAt": "2026-09-21T20:18:08.828454+00:00"
 }
